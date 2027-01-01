@@ -1,0 +1,3 @@
+# reddekar
+
+Claude öğrenme projesi.
